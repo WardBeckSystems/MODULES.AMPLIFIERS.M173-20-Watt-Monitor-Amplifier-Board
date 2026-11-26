@@ -41,7 +41,7 @@ Notes sheet of the 20 watt monitor amp PCB schematic, cropped.
 - **Title block:** (102, 17)–(253, 88) mm: WBS WAAD-BECK BYSTEMs LTD- · DRN: · DPs 20 WATT MONITOR AMP · DATE sept 1973 · CKD_ · Ra · P C B SCHEMATIC · SCALE · TOLS · XX
 - **Wiring (first pass):** 10 connected wire groups from 105 runs; labelled ends: 247 mm → WBS, ON; 200 mm → DRN:, DATE, CKD_; 156 mm → LTD-, WBS, WAAD-BECK, 20 WATT; 60 mm → SCHEMATIC, 173-02-001, ISS.; 36 mm → NOTES:, UNLEss, 'aWATT,
 
-Every curve, box, word and wire group: [1973 - 173-02-001 - 20 WATT MONITOR AMP PCB SCHEMATIC - DRN DPS - ISS 6 (traced).json](../SCHEMATICS/1973%20-%20173-02-001%20-%2020%20WATT%20MONITOR%20AMP%20PCB%20SCHEMATIC%20-%20DRN%20DPS%20-%20ISS%206%20(traced).json) (the CAD file: `1973 - 173-02-001 - 20 WATT MONITOR AMP PCB SCHEMATIC - DRN DPS - ISS 6 (traced).dxf`).
+Every curve, box, word and wire group: [1973 - 173-02-001 - 20 WATT MONITOR AMP PCB SCHEMATIC - DRN DPS - ISS 6 (traced).json](../SCHEMATICS/1973%20-%20173-02-001%20-%2020%20WATT%20MONITOR%20AMP%20PCB%20SCHEMATIC%20-%20DRN%20DPS%20-%20ISS%206%20%28traced%29.json) (the CAD file: `1973 - 173-02-001 - 20 WATT MONITOR AMP PCB SCHEMATIC - DRN DPS - ISS 6 (traced).dxf`).
 
 ## Full text
 
