@@ -1,6 +1,6 @@
 # M173 20 Watt Monitor Amplifier Board · Amplifiers
 
-Ward-Beck Systems M173, 1970|3. Wiki page: [M173 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M173.html)
+Ward-Beck Systems M173, 1970|3. Wiki page: [M173 on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.AMPLIFIERS.M173-20-Watt-Monitor-Amplifier-Board/)
 
 | Folder | What is in it | Files |
 |---|---|---|

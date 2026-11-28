@@ -1,5 +1,5 @@
 # 1970 - 173-06-001 - M621 20W MONITOR AMPLIFIER P.C.B. LAYOUT - DRN DPS - ISS 4 (3).jpg
-Wiki page: [M173](../../../../PAGES/M173.md)
+Wiki page: [M173](../)
 
 
 - **Year:** 1970 (title block date)

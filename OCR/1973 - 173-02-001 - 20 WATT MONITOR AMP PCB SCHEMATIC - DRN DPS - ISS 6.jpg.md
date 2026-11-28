@@ -1,5 +1,5 @@
 # 1973 - 173-02-001 - 20 WATT MONITOR AMP PCB SCHEMATIC - DRN DPS - ISS 6.jpg
-Wiki page: [M173](../../../../PAGES/M173.md)
+Wiki page: [M173](../)
 
 
 - **Year:** 1973 (title block date)
